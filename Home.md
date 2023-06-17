@@ -79,8 +79,8 @@ Tienen sus métodos Getters y Setters para todos los atributos
 Los métodos para agregar Doctores, pacientes y citas agregan a las listas los objetos inicializados.
 El método relacionar cita sirve cuando hay citas que no tienen doctor ni paciente, el sistema invalidará el método si no hay cita que se relaciones con el ID.
 
-El método agregarAdmin agrega los valores de usuario y contraseña al HashMap de amdministradores
-El método verificaAdmin comprueba si el usuario y contraseña usados corresponen con algún administrador existente.
+El método agregarAdmin agrega los valores de usuario y contraseña al HashMap de administradores
+El método verificaAdmin comprueba si el usuario y contraseña usados corresponden con algún administrador existente.
 
 Los métodos para buscar doctores, pacientes y citas usan un for each loop para recorrer las listas, después usa un if para checar si existe el ID introducido en el sistema.
 
@@ -92,4 +92,4 @@ El método guardarInfo usa un bufferedWriter para escribir al archivo de texto l
 
 Se usan for each loops para recorrer las listas y escribir la información al archivo de texto.
 
-El método checar-citas usa un condicional para verificar que existan citas creadas, en caso de existirm el programa usa un for each loop para recorrer todas las citas e imprimirlas.
+El método checar-citas usa un condicional para verificar que existan citas creadas, en caso de existir el programa usa un for each loop para recorrer todas las citas e imprimirlas.
