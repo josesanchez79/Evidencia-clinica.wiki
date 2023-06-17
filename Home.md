@@ -93,3 +93,11 @@ El método guardarInfo usa un bufferedWriter para escribir al archivo de texto l
 Se usan for each loops para recorrer las listas y escribir la información al archivo de texto.
 
 El método checar-citas usa un condicional para verificar que existan citas creadas, en caso de existir el programa usa un for each loop para recorrer todas las citas e imprimirlas.
+
+El repositorio cuenta con un archivo llamado Artifact dónde se encuentra el jar ejecutable para el programa.
+Se puede usar el jar usando CMD, accediendo al directorio donde se encuentra y usando el comando java -jar Clinica.jar
+
+En caso de querer generar el jar, usar IntelliJ para generar el Jar con ayuda de la función project structure.
+
+
+Este programa fue diseñado y escrito por: José Luis Sánchez Ponce
