@@ -22,7 +22,9 @@ Una vez dado de alta otro admin, se puede comentar o eliminar la linea hardcodea
 Diagramas de clase y flujo
 
 ![Evidencia Diagrama de flujo drawio (1)](https://github.com/josesanchez79/Evidencia/assets/134971885/5b281f7b-90e2-4dfe-9e00-ba7d4e15bf66)
-![Diagrama de clases drawio (1)](https://github.com/josesanchez79/Evidencia/assets/134971885/f9a53df4-80e7-4657-a12c-98ce19e4666b)
+
+![Diagrama de clases drawio (2)](https://github.com/josesanchez79/Evidencia/assets/134971885/f6d61518-3611-4829-bd8d-5528d35aa591)
+
 
 Clases:
 
