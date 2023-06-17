@@ -93,7 +93,3 @@ El método guardarInfo usa un bufferedWriter para escribir al archivo de texto l
 Se usan for each loops para recorrer las listas y escribir la información al archivo de texto.
 
 El método checar-citas usa un condicional para verificar que existan citas creadas, en caso de existirm el programa usa un for each loop para recorrer todas las citas e imprimirlas.
-
-
-
-
